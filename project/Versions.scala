@@ -27,7 +27,7 @@ object Versions {
   val Scalatest               = "3.2.20"
   val Shapeless               = "2.3.13"
   val Sttp                    = "4.1.5"
-  val SttpModel               = "1.9.0"
+  val SttpModel               = "1.9.2"
   val SttpShared              = "1.6.0"
   val Fs2                     = "3.16.0"
   val ThreeTenExtra           = "1.11.0"
